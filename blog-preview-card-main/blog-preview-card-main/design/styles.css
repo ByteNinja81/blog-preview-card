@@ -1,0 +1,11 @@
+/*Root Design Specs*/
+:root {
+  --main-color-yellow: hsl(47, 88%, 63%);
+  --card-wrapper: hsl(0, 0%, 100%);
+  --card-description: Gray 500: hsl(0, 0%, 42%);
+  --card-name-author: Gray 950: hsl(0, 0%, 7%);
+
+  --ff-base: 'Figtree' , sans-serif;  
+}
+
+

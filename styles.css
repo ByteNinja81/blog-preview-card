@@ -1,0 +1,105 @@
+:root {
+  --Yellow: hsl(47, 88%, 63%);
+  --White: hsl(0, 0%, 100%);
+  --Gray: hsl(0, 0%, 42%);
+  --Black: hsl(0, 0%, 7%);
+}
+
+/*Universal Styles*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body  {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Figtree", sans-serif;
+  background-color: var(--Yellow);
+}
+
+/*Card Section*/
+
+.card {
+  width: 100%;
+  max-width: 384px;
+  padding: 20px;
+  background-color: var(--White);
+  border: 1px solid var(--Black);
+  border-radius: 10px;
+  box-shadow: 8px 8px 0px var(--Black);
+}
+
+
+.card-image {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.learning {
+  display: inline-block;
+  padding: 5px 10px;
+  background-color: var(--Yellow);
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.card-date  {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.main-heading {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.main-heading:hover {
+  cursor: pointer;
+  color: var(--Yellow);
+  transition: color 0.3s ease;
+}
+
+.card-description {
+  margin-bottom: 10px;
+  color: var(--Gray);
+  font-size: 16px;
+}
+
+/*Footer section*/
+
+.card-footer  {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.author-avatar  {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.avatar-name  {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/*Responsive*/
+
+@media (min-width: 600px) {
+  .card {
+    width: 384px;
+  }
+}
+
+
+
